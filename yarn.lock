@@ -3907,6 +3907,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@remix-run/router@npm:1.23.0":
+  version: 1.23.0
+  resolution: "@remix-run/router@npm:1.23.0"
+  checksum: eaef5cb46a1e413f7d1019a75990808307e08e53a39d4cf69c339432ddc03143d725decef3d6b9b5071b898da07f72a4a57c4e73f787005fcf10162973d8d7d7
+  languageName: node
+  linkType: hard
+
 "@remix-run/serve@npm:2.9.2":
   version: 2.9.2
   resolution: "@remix-run/serve@npm:2.9.2"
@@ -3922,6 +3929,26 @@ __metadata:
   bin:
     remix-serve: dist/cli.js
   checksum: 6062a0e370ab2b59ff20d8aa1398c2b4570562524c0b50be203f8ac34cbf6cbd6d55a3f002388c9f8bc0e5e515f947311ba6461c1cdf9c4ae81400eccb3c2f15
+  languageName: node
+  linkType: hard
+
+"@remix-run/server-runtime@npm:2.17.3":
+  version: 2.17.3
+  resolution: "@remix-run/server-runtime@npm:2.17.3"
+  dependencies:
+    "@remix-run/router": "npm:1.23.0"
+    "@types/cookie": "npm:^0.6.0"
+    "@web3-storage/multipart-parser": "npm:^1.0.0"
+    cookie: "npm:^0.7.2"
+    set-cookie-parser: "npm:^2.4.8"
+    source-map: "npm:^0.7.3"
+    turbo-stream: "npm:2.4.1"
+  peerDependencies:
+    typescript: ^5.1.0
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+  checksum: 87b62e6547ec76a7bee409f90ad9b4ac6972010e41d6f103a1e9bceb197e4ecd572ddf66e7d4c566426fb49c2807be4de2b6d899d9ccbb6561bb1d0090d9cc53
   languageName: node
   linkType: hard
 
@@ -5969,7 +5996,7 @@ __metadata:
     "@remix-run/node": "npm:2.9.2"
     "@remix-run/react": "npm:2.9.2"
     "@remix-run/serve": "npm:2.9.2"
-    "@remix-run/server-runtime": "npm:2.9.2"
+    "@remix-run/server-runtime": "npm:2.17.3"
     "@tanstack/react-table": "npm:8.17.3"
     "@testing-library/jest-dom": "npm:^6.6.3"
     "@testing-library/react": "npm:^16.2.0"
@@ -6341,6 +6368,13 @@ __metadata:
   version: 0.7.1
   resolution: "cookie@npm:0.7.1"
   checksum: 5de60c67a410e7c8dc8a46a4b72eb0fe925871d057c9a5d2c0e8145c4270a4f81076de83410c4d397179744b478e33cd80ccbcc457abf40a9409ad27dcd21dde
+  languageName: node
+  linkType: hard
+
+"cookie@npm:^0.7.2":
+  version: 0.7.2
+  resolution: "cookie@npm:0.7.2"
+  checksum: 9596e8ccdbf1a3a88ae02cf5ee80c1c50959423e1022e4e60b91dd87c622af1da309253d8abdb258fb5e3eacb4f08e579dc58b4897b8087574eee0fd35dfa5d2
   languageName: node
   linkType: hard
 
@@ -15133,7 +15167,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"turbo-stream@npm:^2.0.0":
+"turbo-stream@npm:2.4.1, turbo-stream@npm:^2.0.0":
   version: 2.4.1
   resolution: "turbo-stream@npm:2.4.1"
   checksum: c93470c732787882b0085f23db1802a28c99182e4f3a39906409ab0221405b4cde3fc6e40b1f4f30a9e804e6843b81af58637e7cab3ae575781fb96875eb041f
